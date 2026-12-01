@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1b33"/>
+      <stop offset="1" stop-color="#0a1222"/>
+    </linearGradient>
+    <linearGradient id="ic" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2d6fd2"/>
+      <stop offset="1" stop-color="#173f86"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2d6fd2" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#2d6fd2" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="640" rx="24" fill="url(#grid)"/>
+  <rect width="1280" height="640" rx="24" fill="url(#glow)"/>
+
+  <!-- left: name and tagline -->
+  <g font-family="Menlo, 'SF Mono', Monaco, monospace" font-weight="700">
+    <rect x="80" y="150" width="96" height="96" rx="22" fill="url(#ic)"/>
+    <text x="128" y="193" font-size="40" fill="#fff" text-anchor="middle" letter-spacing="-1.5">ts</text>
+    <text x="128" y="229" font-size="40" fill="#ff8a4c" text-anchor="middle" letter-spacing="-1.5">rs</text>
+    <text x="200" y="228" font-size="92" fill="#ffffff" letter-spacing="-3">ts<tspan fill="#ff8a4c">rs</tspan></text>
+  </g>
+  <g font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="80" y="306" font-size="30" font-weight="600" fill="#dbe6f7">TypeScript in Rust <tspan fill="#8ea3c4" font-weight="400">(unofficial)</tspan></text>
+    <text x="80" y="366" font-size="24" fill="#9fb2d0">TypeScript in VS Code,</text>
+    <text x="80" y="400" font-size="24" fill="#9fb2d0">served by <tspan fill="#ff8a4c" font-weight="600">tsrs</tspan>.</text>
+  </g>
+  <g font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#cfdcf1">
+    <rect x="80" y="444" width="168" height="38" rx="19" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <circle cx="102" cy="463" r="5" fill="#4cc38a"/>
+    <text x="116" y="469">auto-installed</text>
+    <rect x="260" y="444" width="168" height="38" rx="19" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>
+    <circle cx="282" cy="463" r="5" fill="#ff8a4c"/>
+    <text x="296" y="469">updated hourly</text>
+  </g>
+
+  <!-- right: stylized editor -->
+  <g transform="translate(600 120)">
+    <rect x="0" y="0" width="600" height="400" rx="14" fill="#141d2e" stroke="#2a3a57" stroke-width="1.5"/>
+    <path d="M14 0H586A14 14 0 0 1 600 14V40H0V14A14 14 0 0 1 14 0Z" fill="#1b2740"/>
+    <circle cx="24" cy="20" r="6" fill="#ff5f57"/>
+    <circle cx="44" cy="20" r="6" fill="#febc2e"/>
+    <circle cx="64" cy="20" r="6" fill="#28c840"/>
+    <g font-family="Menlo, 'SF Mono', Monaco, monospace" font-size="15">
+      <rect x="96" y="8" width="128" height="32" rx="6" fill="#141d2e"/>
+      <text x="112" y="29" fill="#cfdcf1">app.ts</text>
+    </g>
+    <g font-family="Menlo, 'SF Mono', Monaco, monospace" font-size="18">
+      <g fill="#4a5a78" text-anchor="end">
+        <text x="40" y="84">1</text><text x="40" y="114">2</text><text x="40" y="144">3</text>
+        <text x="40" y="174">4</text><text x="40" y="204">5</text><text x="40" y="234">6</text>
+      </g>
+      <text x="60" y="84"><tspan fill="#c792ea">interface</tspan><tspan fill="#ffcb6b"> User</tspan><tspan fill="#cfdcf1"> {</tspan></text>
+      <text x="82" y="114"><tspan fill="#cfdcf1">name: </tspan><tspan fill="#82aaff">string</tspan><tspan fill="#cfdcf1">;</tspan></text>
+      <text x="60" y="144" fill="#cfdcf1">}</text>
+      <text x="60" y="204"><tspan fill="#c792ea">const</tspan><tspan fill="#cfdcf1"> u: </tspan><tspan fill="#ffcb6b">User</tspan><tspan fill="#cfdcf1"> = { name: </tspan><tspan fill="#f78c6c">42</tspan><tspan fill="#cfdcf1"> };</tspan></text>
+      <path d="M304 212q4 -4 8 0t8 0t8 0t8 0t8 0" fill="none" stroke="#ff6b6b" stroke-width="2"/>
+      <text x="60" y="234" fill="#cfdcf1"></text>
+    </g>
+    <!-- diagnostic tooltip -->
+    <g font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15">
+      <rect x="150" y="228" width="390" height="58" rx="8" fill="#1d2a44" stroke="#33466b"/>
+      <text x="166" y="253" fill="#e6edf8">Type 'number' is not assignable to type 'string'.</text>
+      <text x="166" y="275" fill="#8ea3c4">ts(2322) · checked by <tspan fill="#ff8a4c" font-weight="600">tsrs</tspan></text>
+    </g>
+    <!-- status bar -->
+    <path d="M0 360H600V386A14 14 0 0 1 586 400H14A14 14 0 0 1 0 386Z" fill="#1f5fbf"/>
+    <g font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#ffffff">
+      <text x="16" y="385" fill-opacity=".85">main</text>
+      <text x="120" y="385" fill-opacity=".85">Ln 5, Col 34</text>
+      <text x="584" y="385" text-anchor="end" fill-opacity=".85">TypeScript</text>
+    </g>
+    <rect x="256" y="364" width="238" height="32" rx="5" fill="#ff8a4c"/>
+    <text x="375" y="385" font-family="Menlo, 'SF Mono', Monaco, monospace" font-size="14" font-weight="700" fill="#1a0f08" text-anchor="middle">{ } tsrs 7.1.0-beta.tsrs7</text>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+.git/**
+.gitignore
+.vscodeignore
+test/**
+images/**
+!images/icon.png
+*.vsix
+node_modules/**
+.DS_Store

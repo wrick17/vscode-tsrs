@@ -1,15 +1,58 @@
 {
-  "name": "tsrs-autorestart",
-  "displayName": "tsrs auto-restart",
-  "description": "Restarts the TypeScript server when the tsrs updater switches ~/.local/share/tsrs-editor/current.",
-  "version": "1.0.0",
-  "publisher": "local",
-  "license": "UNLICENSED",
+  "name": "tsrs-vscode",
+  "displayName": "tsrs: TypeScript in Rust (unofficial)",
+  "description": "Serves TypeScript and JavaScript in VS Code with tsrs, a Rust port of TypeScript 7. Downloads tsrs from npm and keeps it up to date.",
+  "version": "0.1.0",
+  "publisher": "wrick17",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wrick17/vscode-tsrs"
+  },
+  "icon": "images/icon.png",
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": [
+    "typescript",
+    "tsrs",
+    "tsgo",
+    "rust"
+  ],
   "engines": {
-    "vscode": "^1.90.0"
+    "vscode": "^1.126.0"
   },
   "main": "./extension.js",
   "activationEvents": [
     "onStartupFinished"
-  ]
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "tsrs.enable",
+        "title": "Enable",
+        "category": "tsrs"
+      },
+      {
+        "command": "tsrs.disable",
+        "title": "Disable",
+        "category": "tsrs"
+      },
+      {
+        "command": "tsrs.checkForUpdates",
+        "title": "Check for Updates",
+        "category": "tsrs"
+      },
+      {
+        "command": "tsrs.showLog",
+        "title": "Show Log",
+        "category": "tsrs"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:uninstall": "node ./uninstall.js",
+    "test": "node --test",
+    "package": "npx -y @vscode/vsce@3 package"
+  }
 }
